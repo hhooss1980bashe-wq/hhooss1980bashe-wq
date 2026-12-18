@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="318" viewBox="0 0 1080 318" role="img">
+<title>Ahmed Hoshyar — Software Engineering, Graphic Design and Video Editing</title>
+<rect width="1080" height="318" rx="22" fill="#11121a"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="49" y="65" fill="#bfaaff" font-size="17" font-weight="bold" letter-spacing="5">CREATIVE PORTFOLIO</text>
+<text x="44" y="153" font-size="76" font-weight="bold" letter-spacing="-3" fill="#faf9f5">Ahmed Hoshyar<tspan fill="#c4fa72">.</tspan></text>
+<g fill="#dedee7" font-size="24"><text x="49" y="215">Software Engineering</text><text x="49" y="257">Graphic Design<tspan fill="#ff9866">  /  </tspan>Video Editing</text></g>
+</g>
+<g transform="translate(685 39)">
+<rect width="158" height="115" rx="16" fill="#c4fa72"/>
+<path d="M55 37 31 57 55 77M103 37 127 57 103 77M88 25 70 89" stroke="#11121a" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<rect x="168" width="178" height="115" rx="16" fill="#bcacff"/>
+<g stroke="#171423" stroke-width="3" fill="none"><path d="M192 87Q257 -45 322 87" stroke-width="5"/><path d="M206 21H308"/><circle cx="206" cy="21" r="5"/><circle cx="308" cy="21" r="5"/><g fill="#faf9f5"><rect x="250" y="14" width="14" height="14"/><rect x="185" y="80" width="14" height="14"/><rect x="315" y="80" width="14" height="14"/></g></g>
+<rect y="125" width="346" height="115" rx="16" fill="#ff9668"/>
+<path d="M32 156V209L76 182Z" fill="#11121a"/>
+<path d="M102 151H318" stroke="#11121a" stroke-width="9" stroke-dasharray="2 10"/>
+<path d="M102 176H185M190 176H262M267 176H318M102 202H146M151 202H237M242 202H318" stroke="#11121a" stroke-width="19"/>
+<path d="M216 148V221" stroke="white" stroke-width="4"/><path d="M205 143H227L216 157Z" fill="white"/>
+</g></svg>
