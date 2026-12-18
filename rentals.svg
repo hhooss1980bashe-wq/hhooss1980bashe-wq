@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="418" viewBox="0 0 1000 418" role="img"><title>Mean Capital Bikeshare rentals per recorded hour, Washington DC, 2011–2012</title><rect width="1000" height="418" rx="18" fill="#0d2236"/><g font-family="Arial, sans-serif">
+<text x="36" y="40" font-size="16" font-weight="700" fill="#89b4ce" text-anchor="start">CAPITAL BIKESHARE    /    WASHINGTON, DC    /    2011–2012</text>
+<text x="36" y="82" font-size="32" font-weight="700" fill="white" text-anchor="start">Average rentals by hour</text>
+<text x="60" y="361.0" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="end">0</text>
+<path d="M78 355.0H952" stroke="#31485d"/>
+<text x="60" y="291.0" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="end">200</text>
+<path d="M78 285.0H952" stroke="#31485d"/>
+<text x="60" y="221.0" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="end">400</text>
+<path d="M78 215.0H952" stroke="#31485d"/>
+<text x="60" y="151.0" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="end">600</text>
+<path d="M78 145.0H952" stroke="#31485d"/>
+<text x="78" y="391" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="middle">00:00</text>
+<text x="230" y="391" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="middle">04:00</text>
+<text x="382" y="391" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="middle">08:00</text>
+<text x="534" y="391" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="middle">12:00</text>
+<text x="686" y="391" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="middle">16:00</text>
+<text x="838" y="391" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="middle">20:00</text>
+<text x="952" y="391" font-size="17" font-weight="400" fill="#bccfe0" text-anchor="middle">23:00</text>
+<g stroke="#ffbd69" stroke-width="4" fill="none" stroke-dasharray="9 7"><polyline points="78,323.22 116,330.67 154,336.39 192,345.98 230,352.11 268,351.96 306,348.44 344,339.81 382,318.02 420,294.93 458,265.43 496,244.64 534,226.81 572,224.54 610,227.37 648,229.42 686,231.55 724,241.76 762,256.63 800,273.91 838,293.84 876,305.28 914,314.38 952,324.92" stroke-linejoin="round"/><path d="M690 74h32"/></g><circle cx="572" cy="224.54393939393938" r="7" fill="#ffbd69"/>
+<text x="732" y="80" font-size="18" font-weight="400" fill="#ffbd69" text-anchor="start">Weekends and holidays</text>
+<text x="572" y="207.54393939393938" font-size="20" font-weight="700" fill="#ffbd69" text-anchor="middle">13:00</text>
+<g stroke="#55e2cb" stroke-width="4" fill="none" ><polyline points="78,342.12 116,349.21 154,351.96 192,353.27 230,353.10 268,346.28 306,319.12 344,253.29 382,188.05 420,270.47 458,307.62 496,299.62 534,284.71 572,285.55 610,290.75 648,284.53 686,252.41 724,171.15 762,182.72 800,233.06 838,267.60 876,289.80 914,306.56 952,323.95" stroke-linejoin="round"/><path d="M485 74h32"/></g><circle cx="724" cy="171.1482965931864" r="7" fill="#55e2cb"/>
+<text x="527" y="80" font-size="18" font-weight="400" fill="#55e2cb" text-anchor="start">Working days</text>
+<text x="724" y="154.1482965931864" font-size="20" font-weight="700" fill="#55e2cb" text-anchor="middle">17:00</text>
+</g></svg>
