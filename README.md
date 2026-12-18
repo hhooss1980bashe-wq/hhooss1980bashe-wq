@@ -16,6 +16,6 @@ I’m Ahmed Hoshyar. I enjoy building software, designing graphics and editing v
 
 **Bike Sharing Demand** · Python, pandas, Matplotlib and Streamlit
 
-A team project with Ronya Idris and Payam Kayfi. The interactive app lets you compare how bike rentals change by hour, season and weather in Washington, DC.
+In this group project, we built an interactive app that lets you compare how bike rentals change by hour, season and weather in Washington, DC.
 
 [Try the app](https://dc-bike-sharing-demand.streamlit.app/) · [View the source code](https://github.com/hhooss1980bashe-wq/softwareengineer)
